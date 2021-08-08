@@ -3,19 +3,21 @@
 ```bash
 ├── Info.plist
 ├── Resource
-│   ├── AppDelegate
-│   ├── SceneDelegate
 │   ├── Assets
 │       └── Assets.xcassets
 │   ├── Constants
 │   ├── Extensions
 │   ├── Fonts
-│   ├── LottieAnimationFiles
 │   └── Storyboards
 ├── Source
+│   ├── AppDelegate
+│   ├── SceneDelegate
 │   ├── Cells
 │   ├── Classes
 │   ├── Models
-│   └── VCs
+│   ├── Network
+│   ├── Protocols
+│   ├── ViewControllers
+│   └── Views
 └── 
 ``` 
