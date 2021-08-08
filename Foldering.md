@@ -1,4 +1,4 @@
-# Foldering
+# Foldering Structure
 
 ```bash
 ├── Info.plist
