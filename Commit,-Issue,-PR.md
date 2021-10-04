@@ -40,5 +40,5 @@ ex) [COMMENT] #30 - 메인 뷰컨 주석 추가
 
 # Pull Request
 
-- title: [#이슈번호] 커밋 내용 요약
+- title: [Commit Type] #이슈번호 - 커밋 내용 요약
 - body: swift (커밋이 한개일 때는 그냥 description 내용 그대로 놔둬도 됨)
